@@ -1,0 +1,13 @@
+azure-functions
+requests
+python-docx
+pytesseract
+PyMuPDF
+pillow
+langdetect
+langcodes
+openai
+azure-core
+azure-search-documents
+azure-storage-blob
+docx2txt

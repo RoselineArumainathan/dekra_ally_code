@@ -1,0 +1,8 @@
+{
+    "prompt-flow-endpoint" : "https://rgallyaicontainerapp.calmforest-99c9efdb.westeurope.azurecontainerapps.io/score",
+    "config-prompt-flow-endpoint" : "http://localhost:8082/score",
+    "contract_index_endpoint" : "https://trigger-index-functionapp-h2g3exaabrd3abbe.westeurope-01.azurewebsites.net/api/contract_indexing_function?code=u9colIVH27mIH6LrW5OSPN_HeGfeAozC3-RV1cQLqq_DAzFuYo0axA==",
+    "clientId" : "692fe6c3-17fa-42a3-9c03-55f5227942e0",
+    "authority": "https://login.microsoftonline.com/common",
+    "sso-enabled": false
+}

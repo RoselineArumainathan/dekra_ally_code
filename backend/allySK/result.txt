@@ -1,0 +1,39 @@
+{
+  "answer": {
+    "Answer": "The term of the Agreement refers to its duration or the time it remains effective.",
+    "AnswerSource": "Effective Date: means the date of signature of this Agreement by the last of the Parties.",
+    "MarkedText": "the date of signature",
+    "SearchResults": [
+      {
+        "title": "This Mutual Confidential Disclosure Agreement (hereinafter referred to...",
+        "summary": "This Mutual Confidential Disclosure Agreement (hereinafter referred to as the “Agreement”) is entered into.",
+        "keyphrases": [
+          "agreement",
+          "confidential",
+          "disclosure"
+        ]
+      },
+      {
+        "title": "In connection with the conclusion of the Agreement,...",
+        "summary": "In connection with the conclusion of the Agreement, the Parties, as controllers of personal data, will make personal data of the following persons available to each other:\n\nrepresentatives signing the Agreement,\n\nemployees or associates of the Parties involved in the performance of the Agreement.",
+        "keyphrases": [
+          "agreement",
+          "party",
+          "parties",
+          "obligation",
+          "clause"
+        ]
+      },
+      {
+        "title": "Effective Date: means the date of signature of this Agreement by the last of the Parties.",
+        "summary": "Effective Date: means the date of signature of this Agreement by the last of the Parties.",
+        "keyphrases": [
+          "agreement",
+          "parties",
+          "signature",
+          "date"
+        ]
+      }
+    ]
+  }
+}
